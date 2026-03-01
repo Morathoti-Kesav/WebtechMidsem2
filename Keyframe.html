@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div{
+                border: 6px solid black;
+                height: 200px;
+                width: 200px;
+                background-color: red;
+                position: relative;
+                animation-name:XYZ;
+                animation-duration: 6s;
+                animation-iteration-count: infinite;
+                animation-duration: alternate;
+            }
+                @keyframes XYZ{
+                    0%{
+                        background-color:red;
+                        left: 0px ;
+                        top:0px;
+                    }
+                    25%{
+                        background-color:green;
+                        left:200px;
+                        top:0px;
+                    }
+                    50%{
+                        background-color:blue;
+                        left: 200px ;
+                        top:200px;}
+                    75%{
+                        background-color:yellow;
+                        left:0px;
+                        top:200px;}
+                    100%{
+                        background-color:red;
+                        left:0px ;
+                        top:0px;}
+                } 
+            
+            
+        </style>
+    </head>
+    <body>
+        <div></div>
+    </body>
+</html>

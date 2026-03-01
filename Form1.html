@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <form>
+        Name <input type="text" id="i1"><br><br>
+        Roll <input type="number" id="i2"><br><br>
+        Gender<input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female <br><br>
+        Course <select id="course">
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>MCA</option>
+        </select>
+
+        <input type="button" value="Submit" onclick="func1()">
+    </form>
+    <script>
+            // name = document.getElementById("i1").value;
+            // roll = document.getElementById("i2").value;
+            // course = document.getElementById("course").value;
+            // gender = document.querySelector('input[name="gender"]:checked').value;
+            // alert("Name: " + name + "\nRoll: " + roll + "\nCourse : " + course + "\nGender: " + gender);
+            function func1(){
+
+    let name = document.getElementById("i1").value;
+    let roll = document.getElementById("i2").value;
+    let course = document.getElementById("course").value;
+
+    let genderElement = document.querySelector('input[name="gender"]:checked');
+    let gender = genderElement ? genderElement.value : "";
+
+    // Update table
+    document.getElementById("ti1").innerHTML = name;
+    document.getElementById("ti2").innerHTML = roll;
+    document.getElementById("ti3").innerHTML = course;
+    document.getElementById("ti4").innerHTML = gender;
+
+    // Update div
+    document.getElementById("output").innerHTML =
+        "<h3>Student Details</h3>" +
+        "<p>Name: " + name + "</p>" +
+        "<p>Roll: " + roll + "</p>" +
+        "<p>Course: " + course + "</p>" +
+        "<p>Gender: " + gender + "</p>";
+}
+        
+    </script>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <td id="ti1"> </td>
+        </tr>
+        <tr>
+            <th>Roll</th>
+            <td id="ti2"> </td>
+        </tr>
+
+        <tr>
+            <th>Course</th>
+            <td id="ti3"> </td>
+        </tr>
+        <tr>
+            <th>Gender</th>
+            <td id="ti4"> </td>
+        </tr>
+    </table>
+    <!-- <script>
+        name = document.getElementById("i1").value
+        roll = document.getElementById("i2").value
+        course = document.getElementById("course").value
+        gender = document.querySelector('input[name="gender"]:checked').value;
+        document.getElementById("ti1").innerHTML = name;
+        document.getElementById("ti2").innerHTML = roll;
+        document.getElementById("ti3").innerHTML = course;
+        document.getElementById("ti4").innerHTML = gender;
+        document.getElementById("output").innerHTML = "<h3>Student Details</h3><p>Name: " + name + "</p><p>Roll: " + roll + "</p><p>Course: " + course + "</p><p>Gender: " + gender + "</p>";
+
+    </script> -->
+    <div id="output"></div>
+</body>
+
+</html>

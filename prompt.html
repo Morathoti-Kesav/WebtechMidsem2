@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="func1()">Click</button>
+        <p id="d1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+        <script>
+            function func1(){
+                var text;
+                var person = prompt("Enter name", "     ");
+                if(person == null || person == ""){
+                    text = "User cancelled the prompt.";
+                }
+                else{
+                    text = "Hello " + person + "! How are you today?";
+                }
+                document.getElementById("d1").innerHTML = text;
+            }
+        </script>
+    </body>
+</html>

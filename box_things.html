@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<form>
+    Name <input type="txt" id="i1"> <br><br>
+    Roll <input type="number" id="i2"> <br><br>
+    Email <input type="email" id="i3"><br><br>
+    Gender <input type="radio" name="gender" value="Male">Male
+    <input type="radio" name="gender" value="Female">Female <br> <br>
+    Course <select id="i4">
+        <option> B Tech</option>
+        <option>M.tech</option>
+        <option>MCA</option>
+    </select> <br> <br>
+</form>
+    <button onclick="func1()">Register</button>
+    <script>
+   
+        function func1() {
+        let name = document.getElementById("i1").value ;
+        let roll = document.getElementById("i2").value;
+        let email = document.getElementById("i3").value;
+        let gender = document.querySelector('input[name="gender"]:checked').value;
+        let course = document.getElementById("i4").value; 
+      
+      
+        document.getElementById("tname").innerHTML = name;
+        document.getElementById("troll").innerHTML = roll;
+        document.getElementById("temail").innerHTML = email;
+        document.getElementById("tgender").innerHTML = gender;
+        document.getElementById("tcourse").innerHTML = course;
+            if (confirm("are you sure to continue?")) {
+                let age = prompt("Enter your age", "  ");
+                document.getElementById("tage").innerHTML = age;
+                alert("Registration successful");
+            }
+            else {
+                func1();
+            }
+            
+
+        }
+
+    </script>
+
+    <div>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <td id="tname"></td>
+            </tr>
+            <tr>
+                <th>Roll</th>
+                <td id="troll"></td>
+            </tr>
+            <tr>
+                <th>email</th>
+                <td id="temail"></td>
+            </tr>
+            <tr>
+                <th>Gender</th>
+                <td id="tgender"></td>
+            </tr>
+            <tr>
+                <th>Course</th>
+                <td id="tcourse"></td>
+            </tr>
+            <tr>
+                <th>Age</th>
+                <td id="tage"></td>
+            </tr>
+
+        </table>
+    </div>
+
+
+</html>

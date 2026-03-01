@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form onsubmit="return false;">
+            Name: <input type="txet" id="i1"> <br><br>
+            Email: <input type="email" id="i2"><br><br>
+            Course: <select id="i3">
+                <option>B.Tech</option>
+                <option>M.Tech</option>
+                <option>MCA</option>
+            </select><br><br>
+            <button onclick="SaveData()">Save</button>
+            <button onclick="GetData()">Retrieve</button>
+        </form>
+        <h3 id="output"></h3>
+        <script>
+            function SaveData(){
+                var name=document.getElementById("i1").value;
+                var email=document.getElementById("i2").value;
+                var course= document.getElementById("i3").value;
+                localStorage.setItem("name",name);
+                localStorage.setItem("email",email);
+                localStorage.setItem("course",course);
+                alert("Data saved successfully");
+            }
+
+            function GetData(){
+                var name= localStorage.getItem("name");
+                var email = localStorage.getItem("email");
+                var course=localStorage.getItem("course");
+
+                document.getElementById("output").innerHTML="Name: "+name+"<br>"+"Email: "+email+"<br>"+"Course: "+course
+            }
+
+            
+        </script>
+    </body>
+</html>

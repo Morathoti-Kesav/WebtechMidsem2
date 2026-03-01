@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <button onclick="func1()">Click Me</button>
+    <p id="d1"> lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+
+<script>
+    function func1(){
+        let txt; 
+
+        if(confirm("Press a button")){
+            txt = "You pressed OK!";
+        }
+        else{
+            txt = "You pressed Cancel!";
+        }
+        document.getElementById("d1").innerHTML = txt;
+    }
+    
+</script>
+</body>
+</html>
